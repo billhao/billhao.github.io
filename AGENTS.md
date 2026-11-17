@@ -1,6 +1,6 @@
-# CLAUDE.md
+# AGENTS.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+Shared project guidance for coding agents working in this repository.
 
 ## What this is
 Personal notes/writing site at https://billhao.github.io — Jekyll + minima on GitHub Pages, repo billhao/billhao.github.io. Simplicity is the explicit top requirement: no features beyond publishing text.

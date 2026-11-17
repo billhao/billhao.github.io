@@ -20,5 +20,5 @@ header_pages:
 exclude:
   - drafts
   - README.md
-  - CLAUDE.md
+  - AGENTS.md
   - .gitignore
